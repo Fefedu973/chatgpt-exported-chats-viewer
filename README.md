@@ -2,6 +2,8 @@
 
 A local-first web app for exploring a ChatGPT data export without uploading the archive to a server.
 
+**Live app:** [fefedu973.github.io/chatgpt-exported-chats-viewer](https://fefedu973.github.io/chatgpt-exported-chats-viewer/)
+
 ## Features
 
 - Import either a complete ChatGPT export ZIP or a standalone `conversations.json`.
